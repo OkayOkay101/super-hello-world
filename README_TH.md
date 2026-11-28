@@ -1,12 +1,12 @@
 # super-hello-world
 
+[English](README.md) | [ภาษาไทย](README_TH.md)
+
 เว็บแอปพลิเคชันสายรุ้งแบบอินเทอร์แอคทีฟพร้อมเสียงโน้ตดนตรี Web Audio, ข้อความปรับแต่งได้, ธีม, พลุกระดาษ และรองรับ PWA แบบออฟไลน์
 
 [ดูหน้าเว็บจริง](https://okayokay101.github.io/super-hello-world/)
 
 ![ภาพหน้าจอ Super Rainbow Hello World](docs/images/screenshot.png)
-
-**ภาษาไทย** · [English](README.md)
 
 ## ฟีเจอร์
 
@@ -19,6 +19,12 @@
 - **ธีมและพาเลตต์สี:** สลับได้ 4 ธีม (Dark, Day Sky, Starry Night, Rainy) และ 4 ชุดสี (Classic, Pastel, Neon, Gold)
 - **บันทึกภาพและแชร์ลิงก์:** ส่งออกการ์ดเป็นไฟล์ PNG, แชร์ข้อความผ่าน `?msg=YourMessage` และปรับความเร็วแอนิเมชันหรือเต็มจอ
 - **PWA และการเข้าถึง:** แคชใช้งานออฟไลน์ผ่าน [`sw.js`](sw.js), [`manifest.json`](manifest.json) และรองรับ `prefers-reduced-motion`
+
+## เทคโนโลยีที่ใช้ (Tech Stack)
+
+- **ส่วนหน้า (Frontend):** HTML5, CSS3, Vanilla JavaScript, Canvas 2D
+- **ระบบเสียงและฟอนต์:** Web Audio API, Google Fonts (`Kanit`, `Poppins`, `Montserrat`, `Fredoka`)
+- **PWA:** Service Worker (`sw.js`), Web App Manifest (`manifest.json`)
 
 ## ข้อกำหนด
 
@@ -41,3 +47,7 @@ python -m http.server 8000
 - `manifest.json`: ไฟล์กำหนดค่า PWA
 - `sw.js`: Service Worker สำหรับแคชใช้งานออฟไลน์
 - `docs/images/screenshot.png`: ภาพหน้าจอหลักของแอป
+
+## สัญญาอนุญาต (License)
+
+ยังไม่มีไฟล์สัญญาอนุญาต (License) ในรีโพซิทอรีนี้
