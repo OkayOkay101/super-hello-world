@@ -1,12 +1,12 @@
 # super-hello-world
 
+[English](README.md) | [ภาษาไทย](README_TH.md)
+
 Interactive Rainbow Hello World web app with Web Audio chimes, customizable text, themes, confetti, and offline PWA support.
 
 [Live demo](https://okayokay101.github.io/super-hello-world/)
 
 ![Super Rainbow Hello World screenshot](docs/images/screenshot.png)
-
-[ภาษาไทย](README_TH.md) · **English**
 
 ## Features
 
@@ -19,6 +19,12 @@ Interactive Rainbow Hello World web app with Web Audio chimes, customizable text
 - **Themes and palettes:** switch between 4 themes (Dark, Day Sky, Starry Night, Rainy) and 4 color palettes (Classic, Pastel, Neon, Gold).
 - **Snapshot and share:** download a PNG card, share custom text via `?msg=YourMessage`, and toggle fullscreen or animation speed.
 - **PWA and accessibility:** offline caching via [`sw.js`](sw.js), [`manifest.json`](manifest.json), and `prefers-reduced-motion` support.
+
+## Tech Stack
+
+- **Frontend:** HTML5, CSS3, Vanilla JavaScript, Canvas 2D
+- **Audio & Typography:** Web Audio API, Google Fonts (`Kanit`, `Poppins`, `Montserrat`, `Fredoka`)
+- **PWA:** Service Worker (`sw.js`), Web App Manifest (`manifest.json`)
 
 ## Requirements
 
@@ -41,3 +47,7 @@ Open `http://localhost:8000` in your browser. Serving over HTTP ensures the Serv
 - `manifest.json`: PWA web app manifest
 - `sw.js`: Service Worker for offline caching
 - `docs/images/screenshot.png`: main interface screenshot
+
+## License
+
+No license file is included in this repository.
